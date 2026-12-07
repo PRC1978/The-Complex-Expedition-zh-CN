@@ -1,0 +1,87 @@
+INSERT TAPE	插入录像带
+Press any key	按任意键继续
+Test	测试
+Options	设置
+Quit	退出游戏
+CONTROLS	操作说明
+OPTIONS	设置
+DISPLAY	显示
+Master Volume	主音量
+Interaction Icon	互动图标
+High	高
+Reduce Camera Shake	减弱镜头晃动
+OFF	关
+Voice Volume	语音音量
+UI Volume	界面音量
+Camera Volume	摄像机音效音量
+V-Sync	垂直同步
+Shadow Quality	阴影质量
+Reflection Quality	反射质量
+GI Quality	全局光照质量
+SOUND	声音
+Resolution	分辨率
+Fullscreen	全屏
+Window Mode	窗口模式
+Framerate Limit	帧率上限
+Back	返回
+GRAPHICS	画质
+Texture Quality	纹理质量
+Eject Tape	返回主菜单
+RESUME	继续游戏
+SKIP INTRO	跳过开场
+Mouse Sensitivity	鼠标灵敏度
+Move Right	向右移动
+Invert Mouse Y 	反转鼠标纵轴
+Move Left	向左移动
+KEY INFO	按键说明
+Move Backward	向后移动
+Move Forward	向前移动
+Camera Zoom In	镜头拉近
+LEFT CTRL	左 Ctrl 键
+LMB	鼠标左键
+RMB	鼠标右键
+Press once to crouch, or hold down to crawl.	轻按蹲下，按住匍匐。
+SPACE	空格
+KEY INFORMATION	按键说明
+Camera Zoom Out	镜头拉远
+Interact	互动
+Toggle Camera Light	开关摄像灯
+Crouch/Crawl	蹲下／匍匐移动
+MOUSE OPTIONS	鼠标设置
+Invert Mouse X	反转鼠标横轴
+Recovered Footage II	寻获录像 II
+THE COMPLEX	复体
+DELETE TAPE?	删除这份存档？
+NO	取消
+Saved data will be permanently erased.	存档将被永久删除。
+YES	确定
+ARE YOU SURE?	确定要继续吗？
+QUIT GAME?	退出游戏？
+Yes	确定
+EJECT TAPE?	返回主菜单？
+No	取消
+Saving unavailable at this point.	当前进度无法保存。
+Progress is saved.	已保存游戏进度。
+SKIP INTRO?	跳过开场？
+The Complex series is not connected with previously established Backrooms media.\r\n\r\nConsider this a new take on the Backrooms.	《复体》系列与既有的后室作品没有关联。\r\n\r\n这是对后室的全新诠释。
+LOADING	载入中
+Game by  ISAR ADESSA	游戏制作  ISAR ADESSA
+Music & Sound by  GAVINO JAMES	音乐与音效  GAVINO JAMES
+FATAL ERROR\r\nUNHANDLED EXCEPTION: EXCEPTION-ACCESS-VIOLATION 00000000100000000\r\n\r\nEXITING...	致命错误\r\n未处理的异常：EXCEPTION-ACCESS-VIOLATION 00000000100000000\r\n\r\n正在退出……
+Lowest	最低
+Medium	中
+Higher	较高
+Max Quality	最高
+Low	低
+Mid	中
+Ultra	极高
+ON	开
+I - THE EXPEDITION	I · 远征
+II - THE COMPLEX	II · 复体
+III- THE POOLS	III · 泳池
+IV- THE HOTEL	IV · 酒店
+V- THE MALL	V · 商场
+VI - THE GAP	VI · 裂隙
+LOAD TAPE	读取录像带
+Neuman            ISAR ADESSA\r\nMike              GAVINO JAMES\r\nDavid              DAVID ADESSA\r\nResearcher VA 1               DANÍEL ARON\r\nResearcher VA 2        SIGURJÓN BIRGIR \r\nResearcher VA 3             GUÐJÓN FREYR\r\nResearcher VA 4   UNNSTEINN ADRIAN\r\n\r\nSPECIAL THANKS\r\n\r\nPactune - Premium Patron\r\nTenderize - Plus Patron\r\nBen Maas - Plus Patron\r\nSerenity - Room inspiration\r\nVixian Voxels - Additional 3D Models 	纽曼　ISAR ADESSA\r\n迈克　GAVINO JAMES\r\n大卫　DAVID ADESSA\r\n研究员配音 1　DANÍEL ARON\r\n研究员配音 2　SIGURJÓN BIRGIR\r\n研究员配音 3　GUÐJÓN FREYR\r\n研究员配音 4　UNNSTEINN ADRIAN\r\n\r\n特别鸣谢\r\n\r\nPactune · 高级赞助\r\nTenderize · 进阶赞助\r\nBen Maas · 进阶赞助\r\nSerenity · 房间设计灵感\r\nVixian Voxels · 补充 3D 模型
+PLAYTESTERS\r\n\r\nVixian Voxels\r\nSargentReckless\r\nGavino James\r\nNicolai G\r\nSoar\r\nC C WOOD (Plexy)\r\nStanley Lynch\r\nJerryBerry\r\nRoody\r\nMyrha\r\nTheBattyBat\r\nPopcat In Backrooms	试玩测试\r\n\r\nVixian Voxels\r\nSargentReckless\r\nGavino James\r\nNicolai G\r\nSoar\r\nC C WOOD (Plexy)\r\nStanley Lynch\r\nJerryBerry\r\nRoody\r\nMyrha\r\nTheBattyBat\r\nPopcat In Backrooms
